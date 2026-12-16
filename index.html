@@ -1,5 +1,10 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>長友スタイル 第11期 体験セミナー</title>
-<meta name="description" content="長友スタイル『信頼を着る』第11期 体験セミナー＆説明会／銀座ショッピング同行体験。2026年11月29日・12月6日・12月12日・12月13日開催。">
+<meta name="description" content="長友スタイル『信頼を着る』第11期 体験セミナー＆説明会／銀座ショッピング同行体験。ご好評につき、2027年1月23日（土）に1日限定で追加開催。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap">
@@ -91,10 +96,23 @@ footer .logo{width:170px;margin:0 auto 10px}
 .hero h1 .sub{display:block;margin-top:14px;font-size:clamp(18px,2.3vw,26px);letter-spacing:.14em;font-weight:400}
 .hero .lead{margin-top:22px;font-size:15px;line-height:2;color:color-mix(in srgb,var(--on-green) 86%,transparent);max-width:32em}
 .hero-under{padding-top:96px;display:grid;grid-template-columns:1fr auto;gap:28px 40px;align-items:end}
-.hero-dates{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline}
-.hero-dates .lbl{font-size:12px;letter-spacing:.3em;color:var(--gold)}
-.hero-dates .d{font-size:clamp(20px,2.4vw,26px);letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.hero-dates .d small{font-size:.6em;color:var(--ink-soft)}
+.hero-under .hero-history{grid-column:1/-1;grid-row:2}
+@media (min-width:641px){.hero-under .btn{grid-column:2;grid-row:1}}
+.hero-under .hero-history{font-size:13px;color:var(--ink-soft)}
+.hero-under .btn{justify-self:end}
+.additional-label{display:inline-block;padding:.15em .8em;background:var(--green-deep);color:var(--on-green);font-size:13px;letter-spacing:.08em}
+.additional-date{display:block;margin:.22em 0;font-size:clamp(25px,4.4vw,44px);font-weight:700;line-height:1.4;letter-spacing:.02em}
+.past-schedule{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .75em;font-size:13px}
+.past-date{white-space:nowrap;text-decoration:line-through;text-decoration-color:#b44364;text-decoration-thickness:1.5px}
+.schedule-feature{background:var(--tbd-bg);border:1px solid var(--line);padding:clamp(20px,4vw,40px);text-align:center}
+.schedule-feature .schedule-hours{color:var(--ink-soft)}
+.schedule-history-title{margin:28px 0 12px;text-align:center;font-size:15px;color:var(--ink-soft)}
+.date.is-ended{color:var(--ink-soft)}
+.date.is-ended .n{white-space:normal}
+.date .ended-label{font-size:12px;font-weight:700}
+.overview .past-schedule{margin-top:.4em;color:var(--ink-soft)}
+.entry .summary .past-schedule{color:var(--gold-soft)}
+.entry .past-date{text-decoration-color:#f2a6b8}
 .hero-note{grid-column:1/-1;font-size:14px;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:16px}
 
 /* ---------- sections ---------- */
@@ -231,6 +249,7 @@ section{padding-block:clamp(72px,11vw,136px)}
 .entry .summary{display:inline-grid;grid-template-columns:auto auto;gap:6px 28px;text-align:left;margin:8px auto 40px;font-size:15px;font-variant-numeric:tabular-nums}
 .entry .summary dt{color:var(--gold-soft);letter-spacing:.2em;font-size:13px;padding-top:3px}
 .entry .summary dd{margin:0}
+.entry .btn[hidden]{display:none}
 .entry .fine{margin-top:22px;font-size:13px;color:color-mix(in srgb,var(--on-green) 70%,transparent)}
 .pending{display:inline-block;margin-top:14px;font-size:13px;letter-spacing:.08em;color:var(--gold-soft)}
 
@@ -266,7 +285,6 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
   .hero-card{margin:-28px 8px 0;}
   .hero-under{padding-top:36px;grid-template-columns:1fr}
   .hero-under .btn{width:100%}
-  .hero-dates{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}.hero-dates .lbl{grid-column:1/-1}
   .worries,.flow,.plans,.works{grid-template-columns:1fr}
   .timeline{grid-template-columns:1fr 1fr;row-gap:18px}
   .book{grid-template-columns:1fr}
@@ -279,11 +297,12 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
   .entry .summary dd{margin-bottom:10px}
 }
 </style>
-
+</head>
+<body>
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="STYLIST Nagatomo Office"><span class="logo" role="img" aria-label="STYLIST Nagatomo Office"></span></a>
-    <a class="btn" href="#entry">日程を選んで申し込む</a>
+    <a class="btn" href="#entry">お申し込みのご案内</a>
   </div>
 </header>
 
@@ -300,15 +319,14 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
         </div>
       </div>
       <div class="hero-under">
-        <div class="hero-dates">
-          <span class="lbl">開催日</span>
-          <span class="d">11/29<small>（日）</small></span>
-          <span class="d">12/6<small>（日）</small></span>
-          <span class="d">12/12<small>（土）</small></span>
-          <span class="d">12/13<small>（日）</small></span>
+        <div class="hero-announcement">
+          <span class="additional-label">体験セミナー 追加開催決定</span>
+          <p class="additional-date"><time datetime="2027-01-23">2027年1月23日（土）</time></p>
+          <p>おかげさまで、2026年の体験セミナーは全4回とも大好評のうちに終了しました。<br>追加開催のご希望にお応えし、1日限定で開催します。</p>
         </div>
+        <div class="hero-history"><span class="past-schedule"><strong>2026年開催終了</strong><span><span class="past-date"><time datetime="2026-11-29">11/29（日）</time></span>・<span class="past-date"><time datetime="2026-12-06">12/6（日）</time></span>・<span class="past-date"><time datetime="2026-12-12">12/12（土）</time></span>・<span class="past-date"><time datetime="2026-12-13">12/13（日）</time></span></span></span></div>
         <a class="btn ghost" href="#program">体験セミナーの詳細を見る<span class="arr"></span></a>
-        <p class="hero-note">2026年｜午前 10:00–11:30 体験セミナー＆説明会（東京都港区内）／希望者は午後 12:00–15:30 ランチ＆ショッピング同行体験（都内某所）</p>
+        <p class="hero-note">午前 10:00–11:30 体験セミナー＆説明会（東京都港区内）／希望者は午後 12:00–15:30 ランチ＆ショッピング同行体験（都内某所）</p>
       </div>
     </div>
   </div>
@@ -433,7 +451,7 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
       <ul class="notes">
         <li>午後のショッピング同行体験は、午前の体験セミナーにご参加の方のみお申し込みいただけます（午後のみのご参加はできません）。</li>
         <li>ランチ代、ショッピングで商品をご購入される場合の代金は、各自のご負担となります。</li>
-        <li>いずれの開催も小人数制です。</li>
+        <li>少人数制で開催します。</li>
       </ul>
     </div>
   </section>
@@ -442,16 +460,21 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
   <section id="schedule">
     <div class="wrap">
       <div class="sec-head center">
-        <span class="latin">Schedule 2026</span>
+        <span class="latin">Schedule</span>
         <h2>開催日程</h2>
       </div>
-      <div class="dates">
-        <div class="date"><span class="m">Nov</span><span class="n">29</span><span class="w">日曜日</span><span class="j">2026/11/29</span></div>
-        <div class="date"><span class="m">Dec</span><span class="n">6</span><span class="w">日曜日</span><span class="j">2026/12/6</span></div>
-        <div class="date sat"><span class="m">Dec</span><span class="n">12</span><span class="w">土曜日</span><span class="j">2026/12/12</span></div>
-        <div class="date"><span class="m">Dec</span><span class="n">13</span><span class="w">日曜日</span><span class="j">2026/12/13</span></div>
+      <div class="schedule-feature">
+        <span class="additional-label">1日限定の追加開催</span>
+        <p class="additional-date"><time datetime="2027-01-23">2027年1月23日（土）</time></p>
+        <p class="schedule-hours">午前 10:00–11:30 ／ 午後 12:00–15:30（ご希望の方）<br>対面開催・少人数制</p>
       </div>
-      <p style="text-align:center;margin-top:24px;font-size:14px;color:var(--ink-soft)">各日とも 午前 10:00–11:30 ／ 午後 12:00–15:30　全日程対面開催・小人数制</p>
+      <h3 class="schedule-history-title">2026年の日程（全4回 開催終了）</h3>
+      <div class="dates">
+        <div class="date is-ended"><span class="m">Nov</span><span class="n past-date">29</span><span class="w">日曜日</span><time class="j" datetime="2026-11-29">2026/11/29</time><span class="ended-label">開催終了</span></div>
+        <div class="date is-ended"><span class="m">Dec</span><span class="n past-date">6</span><span class="w">日曜日</span><time class="j" datetime="2026-12-06">2026/12/06</time><span class="ended-label">開催終了</span></div>
+        <div class="date is-ended"><span class="m">Dec</span><span class="n past-date">12</span><span class="w">土曜日</span><time class="j" datetime="2026-12-12">2026/12/12</time><span class="ended-label">開催終了</span></div>
+        <div class="date is-ended"><span class="m">Dec</span><span class="n past-date">13</span><span class="w">日曜日</span><time class="j" datetime="2026-12-13">2026/12/13</time><span class="ended-label">開催終了</span></div>
+      </div>
     </div>
   </section>
 
@@ -529,7 +552,7 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
         <div><dt>名称</dt><dd>長友スタイル『信頼を着る』第11期 体験セミナー＆説明会／ショッピング同行体験</dd></div>
         <div><dt>対象</dt><dd>装いから人生を格上げしたい女性</dd>
         </div>
-        <div><dt>日程</dt><dd>2026年 11月29日（日）・12月6日（日）・12月12日（土）・12月13日（日）</dd></div>
+        <div><dt>日程</dt><dd><strong><time datetime="2027-01-23">2027年1月23日（土）</time>（1日限定の追加開催）</strong><span class="past-schedule"><strong>2026年開催終了</strong><span><span class="past-date"><time datetime="2026-11-29">11/29（日）</time></span>・<span class="past-date"><time datetime="2026-12-06">12/6（日）</time></span>・<span class="past-date"><time datetime="2026-12-12">12/12（土）</time></span>・<span class="past-date"><time datetime="2026-12-13">12/13（日）</time></span></span></span></dd></div>
         <div><dt>午前</dt><dd>10:00–11:30　体験セミナー＆説明会<br>
           会場：東京都港区内（詳細はお申し込み後にご案内）<br>
         </dd>
@@ -602,18 +625,16 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
         <h2>お申し込み</h2>
       </div>
       <dl class="summary">
-        <dt>日程</dt><dd>11/29（日）・12/6（日）・12/12（土）・12/13（日）</dd>
+        <dt>日程</dt><dd><strong><time datetime="2027-01-23">2027年1月23日（土）</time>（追加開催）</strong><span class="past-schedule"><strong>2026年開催終了</strong><span><span class="past-date"><time datetime="2026-11-29">11/29（日）</time></span>・<span class="past-date"><time datetime="2026-12-06">12/6（日）</time></span>・<span class="past-date"><time datetime="2026-12-12">12/12（土）</time></span>・<span class="past-date"><time datetime="2026-12-13">12/13（日）</time></span></span></span></dd>
         <dt>午前のみ</dt><dd>3,300円（税込）　10:00–11:30</dd>
         <dt>午前＋午後</dt><dd>7,700円（税込）　10:00–15:30</dd>
         
         <dt>お支払い</dt><dd>銀行振込／クレジットカード（PayPal）</dd>
       </dl>
       <div>
-        <a class="btn gold" id="entryBtn" href="#entry">日程を選んで申し込む<span class="arr"></span></a>
+        <a class="btn gold" id="entryBtn" hidden>1月23日の体験セミナーに申し込む<span class="arr"></span></a>
+        <p id="entryStatus">1月23日（土）の受付は準備中です。</p>
       </div>
-      <p class="fine">フォームでは、ご希望日と参加プラン（午前のみ／午前＋午後）をお選びいただけます（小人数制）。<br>
-        
-      </p>
     </div>
   </section>
 </main>
@@ -624,9 +645,16 @@ footer{padding-block:40px;text-align:center;font-size:12px;color:var(--ink-soft)
 </footer>
 
 <script>
-  /* フォームURLが決まったら、ここに入れるだけで全ボタンの遷移先が切り替わります */
-  const FORM_URL = "https://forms.gle/AxVCKfuQ5N8cWaLJ6";
+  // 2027年1月23日の選択肢が公開された申込フォームのURLを設定する。
+  const FORM_URL = "";
   if (FORM_URL) {
-    document.querySelectorAll('a[href="#entry"]').forEach(a => { a.href = FORM_URL; a.target = "_blank"; a.rel = "noopener"; });
+    const entryButton = document.getElementById("entryBtn");
+    entryButton.href = FORM_URL;
+    entryButton.target = "_blank";
+    entryButton.rel = "noopener";
+    entryButton.hidden = false;
+    document.getElementById("entryStatus").hidden = true;
   }
 </script>
+</body>
+</html>
